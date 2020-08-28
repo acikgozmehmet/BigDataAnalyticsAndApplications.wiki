@@ -36,31 +36,39 @@ We will focus on installation and getting familiar with Big Data Analytics and A
 
 # In Class Programming
 
-1.	Download the Data from the following link into your google drive. 
+**1.	Download the Data from the following link into your google drive.** 
         https://umkc.box.com/s/y3niwfccpumnzbkyunwyznngb1xtd7a6 
 
-2.	Mount the google drive to Google Colab notebook and read the data using python Pandas library.
-
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task1.png)
-
-3.	Perform 3 data analysis tasks on the data.  
-
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3a.png)
-
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3b.png)
-
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3c.png)
-
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3d.png)
-
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3e.png)
-
-4.	Create the Github repository.
-
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task4a.png)
+**2.	Mount the google drive to Google Colab notebook and read the data using python Pandas library.**
 
 
-5.	Save the Colab notebook in your Github repository. 
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task1.png)
 
-        ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task4b.png)
+**3.	Perform 3 data analysis tasks on the data.**  
+
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3a.png)
+
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3b.png)
+
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3c.png)
+
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3d.png)
+
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task3e.png)
+
+**4.	Create the Github repository.**
+
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task4a.png)
+
+
+**5.	Save the Colab notebook in your Github repository.**
+
+![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_01/Documentation/Task4b.png)
+
+
+**References:** 
+
+*  https://colab.research.google.com/notebooks/intro.ipynb#recent=true
+*  https://app.pluralsight.com/library/courses/leveraging-online-resources-python-analytics/table-of-contents
+
 
