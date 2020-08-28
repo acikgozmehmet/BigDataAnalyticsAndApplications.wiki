@@ -40,6 +40,7 @@ We will focus on installation and getting familiar with Big Data Analytics and A
         https://umkc.box.com/s/y3niwfccpumnzbkyunwyznngb1xtd7a6 
 
 2.	Mount the google drive to Google Colab notebook and read the data using python Pandas library.
+        
 
 3.	Perform 3 data analysis tasks on the data.  
 
