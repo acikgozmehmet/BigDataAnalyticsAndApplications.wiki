@@ -33,6 +33,10 @@ We will focus on installation and getting familiar with Big Data Analytics and A
 
 ![](https://github.com/acikgozmehmet/BigDataAnalyticsAndApplications/blob/master/ICP_02/Documentation/6.png)
 
+
+# Recording 
+[Please click on the link to see the recording ](https://drive.google.com/file/d/1x6ew0SAtcf7iJ9US1fHtqtGO0jdhSIJe/view?usp=sharing)
+
 **References:** 
 
 *  https://colab.research.google.com/notebooks/intro.ipynb#recent=true
