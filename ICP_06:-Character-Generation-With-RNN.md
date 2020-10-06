@@ -1,0 +1,1 @@
+[Please feel free to click the link to see the source code ](https://github.com/UMKC-APL-BigDataAnalytics/icp6-acikgozmehmet/blob/master/Submission_Folder/ICP06_GRU_CharacterGeneration.ipynb)
